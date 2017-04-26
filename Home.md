@@ -25,5 +25,7 @@ Welcome to the Android_Project wiki!
 [Issue](https://github.com/mikepenz/MaterialDrawer/issues/1832)
 
 * Google Maps Utilities (including marker clustering, which is extremely helpful in our project):
+
 [Marker Clustering](https://developers.google.com/maps/documentation/android-api/utility/marker-clustering)
+
 [Google Maps Utils](https://developers.google.com/maps/documentation/android-api/utility/)
